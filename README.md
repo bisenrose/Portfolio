@@ -22,8 +22,8 @@ A simple and elegant portfolio website built with HTML and CSS.
 ### Update Your Information
 
 Open `index.html` and replace:
-- `[Your Name]` - Your actual name
-- `PES1UG23CSXXX` - Your actual SRN
+- `Rose` - Your actual name
+- `PES1UG23AM245` - Your actual SRN
 - Email, LinkedIn, GitHub links in the contact section
 - Project descriptions
 - Skills list
